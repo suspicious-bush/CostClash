@@ -1,0 +1,26 @@
+
+> costclash@2.0.0 test
+> node --test tests/*.test.cjs
+
+✔ 1 published schedule reproduces £730 peak and £2550 total (5.48381ms)
+✔ 2 illustrative schedule reduces pressure without changing cost (239.970835ms)
+✔ 3 independent rolling boundary oracle including duplicate dates (1.051201ms)
+✔ 4 strict UTC calendar day parsing, leap years, DST (0.547198ms)
+✔ 5 locks and date windows independently enforced (0.476743ms)
+✔ 6 milestone prevents late supplier funding (644.145927ms)
+✔ 7 invalid baseline milestone rejected (2.363041ms)
+✔ 8 malformed data, money, profiles and duplicate IDs rejected (0.548229ms)
+✔ 9 all profiles protected against increased 7/30 day peaks (208.69252ms)
+✔ 10 bounded search never misrepresents optimum or violates constraints (3.3348ms)
+✔ 11 deterministic result and input immutability (451.109233ms)
+✔ 12 exhaustive independent oracle across 40 seeded random tiny schedules (203.999256ms)
+✔ 13 money conserved in integer pennies and every returned date verified (220.043857ms)
+✔ 14 no-change with one locked payment and zero false savings (0.29107ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2257.054816
